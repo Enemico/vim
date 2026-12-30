@@ -1,5 +1,3 @@
 # vim
 My vim setup, here just to use it.
-It contains some submodules, so be sure to run "git submodule init" and "git submodule update",
-or even better, use: git clone --recursive git@github.com:Enemico/vim.git 
-
+Plugins are managed with vim-plug. After copying `.vimrc` and `.vim/autoload/plug.vim` to your home folder, run `mkdir -p ~/.vim/undodir` (the `.vimrc` saves undo history there), then start vim and run `:PlugInstall`.

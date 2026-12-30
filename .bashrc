@@ -115,3 +115,13 @@ if ! shopt -oq posix; then
   fi
 fi
 
+
+# Mitogen AI
+# export MITOGEN=$HOME/mitogen-0.2.7
+
+export GOPATH=$HOME/go
+export PATH=$PATH:$GOPATH/bin
+
+eval "$(direnv hook bash)"
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+
